@@ -1,0 +1,18 @@
+# Credentials and secrets
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+kaggle.json
+.kaggle/
+credentials.json
+secrets.json
+
+# Jupyter & Python artifacts
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
